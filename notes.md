@@ -41,3 +41,5 @@ Regex anchors ^ and $ require the whole course code to match. Without them, extr
 | 9 | invalid JSON crashed | parse error was uncaught | try/catch and return [] |
 | 10 | CIT3315 was accepted | regex was not anchored | use ^ and $ |
 Task 1 function exercises added.
+Object, this, destructuring and JSON practice completed.
+Task 2 answers: spread copies; arrow functions have lexical this; ?? preserves 0; invalid JSON raises SyntaxError; stringify and parse convert data to and from text.
