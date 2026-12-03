@@ -40,3 +40,4 @@ Regex anchors ^ and $ require the whole course code to match. Without them, extr
 | 8 | original record changed | copied object by reference | use object spread |
 | 9 | invalid JSON crashed | parse error was uncaught | try/catch and return [] |
 | 10 | CIT3315 was accepted | regex was not anchored | use ^ and $ |
+Task 1 function exercises added.
