@@ -46,3 +46,4 @@ Task 2 answers: spread copies; arrow functions have lexical this; ?? preserves 0
 Array methods and challenge results are shown on analysis.html.
 Sorting uses a copy of the records array.
 Validation checks fields and marks obtained against total.
+Storage validates imported and saved records.
