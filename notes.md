@@ -45,3 +45,4 @@ Object, this, destructuring and JSON practice completed.
 Task 2 answers: spread copies; arrow functions have lexical this; ?? preserves 0; invalid JSON raises SyntaxError; stringify and parse convert data to and from text.
 Array methods and challenge results are shown on analysis.html.
 Sorting uses a copy of the records array.
+Validation checks fields and marks obtained against total.
