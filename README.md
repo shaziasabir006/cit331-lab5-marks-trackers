@@ -13,7 +13,7 @@ Built for CIT331 Web Technologies, Lab 5.
 HTML5, CSS3 and JavaScript. No frameworks.
 
 ## Author
-Your Name, Roll No. XXXXXXX
+Shazia Sabir, Roll No. BSCS-0068
 
 ## Live site
-https://YOUR-USERNAME.github.io/cit331-lab5-marks-tracker/
+https://github.com/shaziasabir006/cit331-lab5-marks-trackers
