@@ -47,3 +47,4 @@ Array methods and challenge results are shown on analysis.html.
 Sorting uses a copy of the records array.
 Validation checks fields and marks obtained against total.
 Storage validates imported and saved records.
+Final testing: debug page should report 10 of 10 tests pass.
