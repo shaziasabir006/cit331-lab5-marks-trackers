@@ -7,7 +7,7 @@ function removeId(list,id){return list.filter(item=>item.id!==id)}
 function cheapNames(items){return items.filter(i=>i.price<100).map(i=>i.name)}
 function withMarks(record,marks){return {...record,obtained:marks}}
 function parseOrEmpty(text){try{return JSON.parse(text)}catch(error){return []}}
-function isCourseCode(code){return /^[A-Z]{3}\\d{3}$/.test(code)}
+function isCourseCode(code){return /^[A-Z]{3}\d{3}$/.test(code)}
 const tests=[
 {name:"double(4)",run:()=>double(4),expect:8},
 {name:"sortNumbers([10, 9, 100, 1])",run:()=>sortNumbers([10,9,100,1]),expect:[1,9,10,100]},
